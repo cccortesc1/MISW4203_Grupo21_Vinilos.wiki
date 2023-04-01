@@ -1,6 +1,6 @@
-###Integrantes
+## Integrantes
 
-###Acuerdos
+## Acuerdos
 
-##Horarios 
+### Horarios 
 Lunes: 19:00 Hora Colombia
