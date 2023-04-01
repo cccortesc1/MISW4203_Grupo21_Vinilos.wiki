@@ -1,1 +1,6 @@
-Welcome to the MISW4203_Grupo21_Vinilos wiki!
+###Integrantes
+
+###Acuerdos
+
+##Horarios 
+Lunes: 19:00 Hora Colombia
