@@ -11,7 +11,11 @@
 | # | Descripción |
 |---|----------------------|
 | 1 | Mantener buena comunicación en el equipo. Si se presentan inconvenientes informar lo antes posible. | 
+| 2 | Ser responsables con las tareas que tengamos asignadas. | 
+| 3 | Estar al día en los contenidos del curso para poder aportar al equipo. | 
+
 
 ## Horario de Reuniones 
 
 Lunes: 19:00 Hora Colombia
+Jueves: 19:30 Hora Colombia
