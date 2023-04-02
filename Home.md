@@ -2,7 +2,7 @@
 
 | Nombre | Correo |
 |----------------|----------------------|
-| Carlos Camilo Cortes Campo | cc.cortesc1@uniandes.edu.co |
+| Carlos Camilo Cortés Campo | cc.cortesc1@uniandes.edu.co |
 | Daniel Felipe Leyva Díaz | d.leyvad@uniandes.edu.co |
 | Olga Magaly Morales Sánchez | o.moraless@uniandes.edu.co |
 
