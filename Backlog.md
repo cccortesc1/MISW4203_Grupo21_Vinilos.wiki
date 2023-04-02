@@ -1,6 +1,6 @@
 | Id   | Nombre                                              | Puntos   |  Responsable |
 | ---- | --------------------------------------------------- | ---------|--------------|
-| [HU01](HU01) | Consultar catálogo de álbumes                       |       |         |
+| [HU01](HU01) | Consultar catálogo de álbumes                       |   3    |         |
 | [HU02](HU02) | Consultar la información detallada de un álbum      |       |         |
 | [HU03](HU03) | Consultar el listado de artistas                    |       |         |
 | [HU04](HU04) | Consultar la información detallada de un artista    |       |         |
