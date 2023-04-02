@@ -5,6 +5,8 @@
 ----------
 ### Inception
 * [Historias de Usuario](Historias-de-usuario)
+* [Backlog](Backlog)
+* [Wireframe]()
 ----------
 ### Sprint 1
 
