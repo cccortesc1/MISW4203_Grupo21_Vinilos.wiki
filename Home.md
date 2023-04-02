@@ -19,3 +19,9 @@
 
 Lunes: 19:00 Hora Colombia
 Jueves: 19:30 Hora Colombia
+
+## Horario de Reuniones 
+
+| Semana 1 |
+|-----------------------|
+| Enlace: (pendiente...) |
