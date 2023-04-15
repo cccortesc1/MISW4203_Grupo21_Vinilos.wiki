@@ -24,4 +24,8 @@ Jueves: 19:30 Hora Colombia
 
 | Semana 1 |
 |-----------------------|
-| **Enlace:** [Video](https://uniandes-my.sharepoint.com/:v:/r/personal/cc_cortesc1_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20software%20para%20aplicaciones%20m%C3%B3viles/Semana1/EvidenciaReuni%C3%B3n.mp4?csf=1&web=1&e=1bMVT9) |
+| **Enlace:** [Video](https://youtu.be/-ptpddoS99E) |
+
+| Semana 2 |
+|-----------------------|
+| **Enlace:** [Video](https://youtu.be/0i2I8u2n7FQ) |
