@@ -11,6 +11,7 @@
 ----------
 ### Sprint 1
 * [Estrategia de pruebas](Estrategia-de-pruebas)
+* [Retrospectiva](https://youtu.be/ZOa-gJHQyQA)
 ----------
 ### Sprint 2
 
