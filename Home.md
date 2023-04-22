@@ -29,3 +29,7 @@ Jueves: 19:30 Hora Colombia
 | Semana 2 |
 |-----------------------|
 | **Enlace:** [Video](https://youtu.be/0i2I8u2n7FQ) |
+
+| Semana 3 |
+|-----------------------|
+| **Enlace:** [Video](https://youtu.be/zUrvbw3E02Y) |
