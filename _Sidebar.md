@@ -10,7 +10,7 @@
 * [Wireframe](https://www.figma.com/file/vQQuHIGXAqyEjTL80wy47U/Vinyls-Mobile-App---Team-21?node-id=0-1)
 ----------
 ### Sprint 1
-
+* [Estrategia de pruebas](Estrategia-de-pruebas)
 ----------
 ### Sprint 2
 
