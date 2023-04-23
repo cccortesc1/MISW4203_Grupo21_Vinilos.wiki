@@ -8,7 +8,7 @@
 * [Historias de Usuario](Historias-de-usuario)
 * [Backlog](Backlog)
 * [Wireframe](https://www.figma.com/file/vQQuHIGXAqyEjTL80wy47U/Vinyls-Mobile-App---Team-21?node-id=0-1)
-* [Retrospectiva](https://youtu.be/ZOa-gJHQyQA)
+* [Retrospectiva](Retrospectiva)
 ----------
 ### Sprint 1
 * [Estrategia de pruebas](Estrategia-de-pruebas)
