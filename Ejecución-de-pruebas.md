@@ -27,3 +27,17 @@ Las pruebas manuales que se llevarán a cabo para validar esta historia son:
 
 
 ## HU05-Listar coleccionistas
+
+Las pruebas manuales que se llevarán a cabo para validar esta historia son:
+
+| Escenario | Descripción de prueba |
+|-----------|----------------------|
+| Escenario 1 | Listar coleccionistas existentes. |
+| Escenario 2 | Listar coleccionistas después de crear un coleccionista. |
+| Escenario 3 | Listar coleccionistas después de actualizar el nombre de un coleccionista existente. |
+| Escenario 4 | Listar coleccionistas después de eliminar un coleccionista existente. |
+
+Documento con las pruebas ejecutadas: 
+[ejecución-de-pruebas-hu05.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362536/ejecucion-de-pruebas-hu05.pdf)
+
+_No se evidenciaron errores en la ejecución de las respectivas pruebas._
