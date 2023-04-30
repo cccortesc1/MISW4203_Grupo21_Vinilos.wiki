@@ -38,6 +38,6 @@ Las pruebas manuales que se llevarán a cabo para validar esta historia son:
 | Escenario 4 | Listar coleccionistas después de eliminar un coleccionista existente. |
 
 Documento con las pruebas ejecutadas: 
-[ejecución-de-pruebas-hu05.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362536/ejecucion-de-pruebas-hu05.pdf)
+[ejecución-de-pruebas-hu05.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362627/ejecucion-de-pruebas-hu05.pdf)
 
 _No se evidenciaron errores en la ejecución de las respectivas pruebas._
