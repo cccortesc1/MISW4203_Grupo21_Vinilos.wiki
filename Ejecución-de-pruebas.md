@@ -9,6 +9,10 @@ Las pruebas manuales que se llevarán a cabo para validar esta historia son:
 | Escenario 3 | Listar álbumes después de actualizar portada. |
 | Escenario 4 | Listar álbumes después de eliminar un álbum. |
 
+Documento con las pruebas ejecutadas: 
+[ejecución-de-pruebas-hu01.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362268/ejecucion-de-pruebas-hu01.pdf)
+
+
 ## HU03-Listar artistas
 
 ## HU05-Listar coleccionistas
