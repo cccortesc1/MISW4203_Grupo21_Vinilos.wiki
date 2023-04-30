@@ -16,4 +16,14 @@ _No se evidenciaron errores en la ejecución de las respectivas pruebas._
 
 ## HU03-Listar artistas
 
+Las pruebas manuales que se llevarán a cabo para validar esta historia son:
+
+| Escenario | Descripción de prueba |
+|-----------|----------------------|
+| Escenario 1 | Listar artistas existentes. |
+| Escenario 2 | Listar artistas después de crear un artista nuevo. |
+| Escenario 3 | Listar artista después de actualizar un artista existente. |
+| Escenario 4 | Listar artista después de eliminar un artisata existente. |
+
+
 ## HU05-Listar coleccionistas
