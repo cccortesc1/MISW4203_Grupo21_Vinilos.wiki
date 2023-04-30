@@ -12,6 +12,7 @@ Las pruebas manuales que se llevarán a cabo para validar esta historia son:
 Documento con las pruebas ejecutadas: 
 [ejecución-de-pruebas-hu01.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362268/ejecucion-de-pruebas-hu01.pdf)
 
+_No se evidenciaron errores en la ejecución de las respectivas pruebas._
 
 ## HU03-Listar artistas
 
