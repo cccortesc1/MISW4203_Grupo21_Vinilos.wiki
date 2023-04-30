@@ -1,3 +1,5 @@
 ## HU01-Listar álbumes
 
-## HU01-Listar álbumes
+## HU03-Listar artistas
+
+## HU05-Listar coleccionistas
