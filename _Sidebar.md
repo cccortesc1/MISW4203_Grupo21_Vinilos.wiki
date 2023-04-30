@@ -14,6 +14,7 @@
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](disenio-arquitectonico)
 * [Gitflow](Gitflow)
+* [Ejecución de pruebas](EjecucionPruebas)
 ----------
 ### Sprint 2
 
