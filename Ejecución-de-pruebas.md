@@ -25,8 +25,13 @@ Las pruebas manuales que se llevarán a cabo para validar esta historia son:
 | Escenario 3 | Listar artista después de actualizar un artista existente. |
 | Escenario 4 | Listar artista después de eliminar un artisata existente. |
 
+Documento con las pruebas ejecutadas: 
+[Diseño Arquitectónico.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362734/Diseno.Arquitectonico.pdf)
+
+_No se evidenciaron errores en la ejecución de las respectivas pruebas._
 
 ## HU05-Listar coleccionistas
+
 
 Las pruebas manuales que se llevarán a cabo para validar esta historia son:
 
