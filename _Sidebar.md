@@ -11,7 +11,7 @@
 * [Retrospectiva](Retrospectiva)
 ----------
 ### Sprint 1
-* [Entrega](EntregaV1)
+* [Entrega Release](EntregaV1)
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](disenio-arquitectonico)
 * [Gitflow](Gitflow)
