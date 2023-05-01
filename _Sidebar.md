@@ -11,6 +11,7 @@
 * [Retrospectiva](Retrospectiva)
 ----------
 ### Sprint 1
+* [APK](APK)
 * [Entrega Release](EntregaV1)
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](disenio-arquitectonico)
