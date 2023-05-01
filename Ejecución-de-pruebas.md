@@ -26,7 +26,7 @@ Las pruebas manuales que se llevarán a cabo para validar esta historia son:
 | Escenario 4 | Listar artista después de eliminar un artisata existente. |
 
 Documento con las pruebas ejecutadas: 
-[Diseño Arquitectónico.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362734/Diseno.Arquitectonico.pdf)
+[ejecución-de-pruebas-hu03.pdf](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11362736/ejecucion-de-pruebas-hu03.pdf)
 
 _No se evidenciaron errores en la ejecución de las respectivas pruebas._
 
