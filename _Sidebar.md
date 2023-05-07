@@ -16,13 +16,16 @@
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](disenio-arquitectonico)
 * [Gitflow](Gitflow)
-* [Burndown Chart](Burndown_Chart)
+* [Burndown Chart Sprint 1](Burndown_Chart)
 * [Ejecución de pruebas](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/wiki/Ejecuci%C3%B3n-de-pruebas)
 * [Retrospectiva](RetrospectivaS1)
 ----------
 ### Sprint 2
-
-
+* [APK]()
+* [Entrega Release]()
+* [Estrategia de pruebas](Estrategia-de-pruebas)
+* [Diseño arquitectónico](disenio-arquitectonico)
+* [Ejecución de pruebas](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/wiki/Ejecuci%C3%B3n-de-pruebas)
 ----------
 ### Sprint 3
 
