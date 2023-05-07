@@ -25,7 +25,6 @@
 * [Entrega Release]()
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](disenio-arquitectonico)
-* [Ejecución de pruebas](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/wiki/Ejecuci%C3%B3n-de-pruebas)
 ----------
 ### Sprint 3
 
