@@ -24,7 +24,7 @@
 * [APK]()
 * [Entrega Release]()
 * [Estrategia de pruebas](Estrategia-de-pruebas)
-* [Diseño arquitectónico](disenio-arquitectonico)
+* [Diseño arquitectónico]()
 ----------
 ### Sprint 3
 
