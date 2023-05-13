@@ -9,3 +9,6 @@ A continuación entcontrará la gráfica de progreso donde se especifica el avan
 | [HU01](HU01) | Consultar catálogo de álbumes                       |    5     |   Felipe     |   15H           |     12.5H        |
 | [HU03](HU03) | Consultar el listado de artistas                    |    3     |   Camilo     |   9H            |     11H          |
 | [HU05](HU05) | Consultar listado de coleccionistas                 |    3     |   Olga       |   9H            |     8H           |
+
+
+# Reflexión (TODO)
