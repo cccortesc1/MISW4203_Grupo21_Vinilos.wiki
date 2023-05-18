@@ -25,6 +25,7 @@
 * [Entrega Release]()
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico]()
+* [Video Retrospectiva](RetrospectivaS2)
 ----------
 ### Sprint 3
 
