@@ -33,6 +33,4 @@
 * [Entrega Release]()
 * [Estrategia de pruebas](Estrategia-de-pruebas3)
 * [Diseño arquitectónico](disenio-arquitectonico3)
-* [Burndown Chart Sprint 3](Burndown_Chart3)
-* [Retrospectiva](RetrospectivaS3)
 ----------
