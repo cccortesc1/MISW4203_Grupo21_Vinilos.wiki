@@ -25,8 +25,8 @@
 * [Entrega Release]()
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](disenio-arquitectonico2)
-* [Video Retrospectiva](RetrospectivaS2)
 * [Burndown Chart Sprint 2](Burndown_Chart2)
+* [Retrospectiva](RetrospectivaS2)
 ----------
 ### Sprint 3
 
