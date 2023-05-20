@@ -24,7 +24,7 @@
 * [APK]()
 * [Entrega Release]()
 * [Estrategia de pruebas](Estrategia-de-pruebas)
-* [Diseño arquitectónico]()
+* [Diseño arquitectónico](disenio-arquitectonico2)
 * [Video Retrospectiva](RetrospectivaS2)
 * [Burndown Chart Sprint 2](Burndown_Chart2)
 ----------
