@@ -12,4 +12,8 @@ A continuación entcontrará la gráfica de progreso donde se especifica el avan
 | [HU06](HU06) | Consultar la información detallada de coleccionista |    3     |   Olga       |   9H            |     12H          |
 
 
-# Reflexión (TODO)
+# Reflexión
+- En general se terminaron 2 historias de 3 propuestas
+- Una de las historias se terminó en un tiempo menor al estimado [HU02](HU02)
+- Una de las historias se terminó en un tiempo superior al estimado [HU06](HU06) 
+- Se tendrá en cuenta el resultado obtenido en esta gráfica para el próximo Sprint
