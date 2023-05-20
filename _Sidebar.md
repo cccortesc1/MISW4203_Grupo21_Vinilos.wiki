@@ -26,6 +26,7 @@
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico]()
 * [Video Retrospectiva](RetrospectivaS2)
+* [Burndown Chart Sprint 2](Burndown_Chart2)
 ----------
 ### Sprint 3
 
