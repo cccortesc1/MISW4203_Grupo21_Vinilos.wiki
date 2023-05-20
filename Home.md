@@ -42,3 +42,12 @@ Jueves: 19:30 Hora Colombia
 |-----------------------|
 | **Enlace:** [Video](https://youtu.be/HDt9GJDxeqY) |
 
+| Semana 6 |
+|-----------------------|
+| **Enlace:** [Video](https://youtu.be/xUHswjKdJSQ) |
+
+| Semana 7 |
+|-----------------------|
+| **Enlace:** [Video](https://youtu.be/xUHswjKdJSQ) |
+
+
