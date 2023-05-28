@@ -33,4 +33,5 @@
 * [Entrega Release]()
 * [Estrategia de pruebas](Estrategia-de-pruebas3)
 * [Diseño arquitectónico](disenio-arquitectonico3)
+* [Prácticas para accesabilidad](practicas-accesibilidad)
 ----------
