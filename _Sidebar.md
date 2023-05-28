@@ -30,7 +30,7 @@
 ----------
 ### Sprint 3
 * [APK]()
-* [Entrega Release]()
+* [Entrega Release](Entrega-sprint3)
 * [Estrategia de pruebas](Estrategia-de-pruebas3)
 * [Diseño arquitectónico](disenio-arquitectonico3)
 * [Prácticas para accesabilidad](practicas-accesibilidad)
