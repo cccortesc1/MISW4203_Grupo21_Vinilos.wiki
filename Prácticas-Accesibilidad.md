@@ -1,6 +1,6 @@
 ## Resultados AccessibilityScanner
 
-Al utilizar la herramienta **AccessibilityScanner** obtuvimos las siguientes sugerencias:
+Al utilizar la herramienta **AccessibilityScanner** obtuvimos las siguientes sugerencias (las cuáles agrupamos en 2 issues):
 
 ![screenshot_20230524-200354_accessibility_scanner_720](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/assets/96266662/726ad001-29e8-4ef9-a501-5abb0f8a593d)
 ![screenshot_20230524-200422_accessibility_scanner_720](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/assets/96266662/1e53a0d4-85eb-4959-9acd-6a844453a6b7)
