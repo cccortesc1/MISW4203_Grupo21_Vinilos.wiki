@@ -30,7 +30,7 @@
 ----------
 ### Sprint 3
 
-* [APK]([vynils-3-sprint.zip](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11585228/vynils-3-sprint.zip))
+* [APK](https://github.com/cccortesc1/MISW4203_Grupo21_Vinilos/files/11585228/vynils-3-sprint.zip)
 * [Entrega Release](Entrega-sprint3)
 * [Estrategia de pruebas](Estrategia-de-pruebas3)
 * [Diseño arquitectónico](disenio-arquitectonico3)
