@@ -50,4 +50,6 @@ Jueves: 19:30 Hora Colombia
 |-----------------------|
 | **Enlace:** [Video](https://youtu.be/xUHswjKdJSQ) |
 
-
+| Semana 8 |
+|-----------------------|
+| **Enlace:** [Video](https://youtu.be/xUHswjKdJSQ) |
